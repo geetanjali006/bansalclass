@@ -1,0 +1,446 @@
+{
+  "seo": {
+    "title": "Bansal Classes Kota | Pioneer of IIT-JEE & NEET Coaching",
+    "description": "Ideal for Scholars. Bansal Classes Private Limited is Rajasthan Kota's pioneer brand for IIT-JEE, NEET, and Foundation coaching, delivering excellence since 1981."
+  },
+  "ticker": {
+    "items": [
+      "🔥 Admissions Open for Session 2026-27! Register for Bansal Classes Direct Admission & Scholarship Test.",
+      "🏆 Bansal Scholarship cum Admission Test (BSAT) is now open! Get up to 100% scholarship on coaching fees.",
+      "🎓 IIT-JEE / NEET Target Batches start on July 15th! Enrol today to study under Kota's best faculty.",
+      "✨ Academic Pride: Over 45 years of teaching excellence and pioneering IIT-JEE preparation in Kota."
+    ]
+  },
+  "navbar": {
+    "brandName": "BANSAL CLASSES",
+    "brandSubtitle": "Private Limited",
+    "logoUrl": "/assets/bansal_logo_clean.png",
+    "links": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About", "href": "#about" },
+      { "label": "Courses", "href": "#courses" },
+      { "label": "Results", "href": "#results" },
+      { "label": "Facilities", "href": "#facilities" },
+      { "label": "Gallery", "href": "#gallery" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "ctaText": "Enquire Now",
+    "demoCtaText": "Book Free Demo"
+  },
+  "hero": {
+    "badge": "Rajasthan Kota's Pioneer Brand",
+    "headline": "Kota's Legacy of Excellence",
+    "headlineHighlight": "Bansal Classes Since 1981",
+    "description": "Ideal for Scholars. Transforming engineering and medical aspirants' dreams into ranks through the legendary VK Bansal study pedagogy and Kota's pioneer preparation systems.",
+    "imageUrl": "/assets/bansal_reception.jpg",
+    "sealUrl": "/assets/seal_logo_highres.jpg",
+    "ctas": {
+      "apply": "Register for BSAT",
+      "enquire": "Enquire Now",
+      "brochure": "Download Brochure",
+      "phone": "+91 744 2755555"
+    }
+  },
+  "stats": {
+    "items": [
+      { "value": 45, "suffix": "+", "label": "Years of Excellence" },
+      { "value": 100000, "suffix": "+", "label": "IIT-JEE Selections" },
+      { "value": 300, "suffix": "+", "label": "Expert Kota Faculty" },
+      { "value": 15, "suffix": "+", "label": "All-India Branches" }
+    ]
+  },
+  "about": {
+    "sectionHeader": {
+      "badge": "About Us",
+      "title": "Legacy of Over 43 Years",
+      "subtitle": "Inspiring minds, shaping careers, and pioneering excellence since 1981."
+    },
+    "paragraphs": [
+      "At Bansal Classes, we are dedicated to academic excellence, building on a legacy of over 43 years of success. Renowned for our structured approach, innovative teaching methodologies, and unwavering commitment to quality education, we empower students to excel in competitive exams like JEE Advanced, NEET UG, and other entrance tests.",
+      "Our personalized teaching and periodic assessments ensure every student receives tailored guidance, fostering confidence and success."
+    ],
+    "imageUrl": "/assets/bansal_reception_about.jpg"
+  },
+  "leadership": {
+    "founder": {
+      "name": "Late V.K. Bansal Sir",
+      "role": "Founder",
+      "tagline": "The Visionary Behind Bansal Classes",
+      "quote": "To reach heights, one must start climbing. And when the journey is difficult, perseverance becomes the key to success.",
+      "paragraphs": [
+        "Late V.K. Bansal Sir, a true pioneer in education, envisioned a platform where aspiring students could receive the right guidance and tools to achieve their dreams of cracking IIT-JEE. With decades of experience, he understood that success in competitive exams requires not just hard work but also strategic preparation—knowing what to study and, equally important, what not to.",
+        "Under his leadership, Bansal Classes revolutionized the coaching landscape with its unique teaching methodologies, unwavering commitment to excellence, and ability to adapt to evolving exam patterns. His dedication has helped thousands of students and parents turn their dreams into reality.",
+        "Even with changing times, his belief in embracing challenges with vigor remains at the core of Bansal Classes. His legacy continues to inspire us as we carry forward his vision of delivering quality education and shaping future leaders."
+      ],
+      "imageUrl": "/assets/vk_bansal.jpg"
+    },
+    "director": {
+      "name": "Sameer Bansal",
+      "role": "MD & CEO",
+      "tagline": "From the Director's Desk",
+      "paragraphs": [
+        "Success demands hard work, proper guidance, and the wisdom to focus on what truly matters. At Bansal Classes, we take pride in meeting the expectations of thousands of students and parents by delivering quality education through our unique teaching methodologies.",
+        "As patterns evolve, so do we, embracing change with determination to ensure the best outcomes for our students. With a steadfast commitment to excellence, we continue to guide aspirants towards achieving their dreams in competitive exams."
+      ],
+      "imageUrl": "/assets/sameer_bansal_md.jpg"
+    }
+  },
+  "courses": {
+    "sectionHeader": {
+      "badge": "Our Programs",
+      "title": "Top-Rated IIT JEE & NEET Programs",
+      "subtitle": ""
+    },
+    "items": [
+      {
+        "title": "Bull's Eye for JEE",
+        "subTitle": "Class XI",
+        "description": "This legendary two-year program is crafted for the sharpest minds aiming to secure admission to prestigious IITs and top engineering colleges. With unmatched precision and rigor, it sets the foundation for unparalleled success in JEE preparation."
+      },
+      {
+        "title": "Nucleus for JEE",
+        "subTitle": "Class XII",
+        "description": "Designed for students who have completed or are about to complete Class XI, this program provides targeted preparation for JEE. Our expert guidance and structured approach pave the way to your dream engineering career."
+      },
+      {
+        "title": "Sterling for JEE",
+        "subTitle": "Class XII",
+        "description": "If you've completed Class XII and aspire to achieve excellence in JEE, this intensive program is perfect for you. With focused preparation and expert mentoring, it equips you to excel and reach your full potential."
+      },
+      {
+        "title": "Bull's Eye for NEET",
+        "subTitle": "Class XI",
+        "description": "This comprehensive two-year program is tailored for ambitious students targeting top medical institutions like AIIMS. It combines precision, rigor, and expertise to ensure you excel in NEET."
+      },
+      {
+        "title": "Nucleus for NEET",
+        "subTitle": "Class XII",
+        "description": "For students completing or about to complete Class XI, this program offers meticulous preparation to help you secure a seat in premier medical colleges. Our expert faculty guides you every step of the way."
+      },
+      {
+        "title": "Sterling for NEET",
+        "subTitle": "Class XII",
+        "description": "Designed for Class XII pass-outs, this program is your gateway to a successful medical career. Our focused coaching and personalized mentoring help you achieve your goal of joining top medical institutions like AIIMS and other prestigious colleges."
+      }
+    ]
+  },
+  "programs": {
+    "sectionHeader": {
+      "badge": "Diverse Range",
+      "title": "Explore our Diverse range of programs",
+      "subtitle": "Tailored academic paths designed to fit every student's learning styles and goals."
+    },
+    "items": [
+      {
+        "title": "Classroom Learning Program (CLP)",
+        "description": "The CLP focuses on differentiated instruction and professional development to cater to individual learning needs."
+      },
+      {
+        "title": "Distance Learning Program (DLP)",
+        "description": "Customized study packages designed for school-specific requirements, including periodic review tests to track performance."
+      },
+      {
+        "title": "All India Test Series (AITS)",
+        "description": "A platform providing the right mix of questions, scheduled tests, and a chance to compete with potential rankers nationwide."
+      },
+      {
+        "title": "Bansal Live",
+        "description": "An online platform bringing education to everyone, anywhere. Access world-class content and courses regardless of geographical location."
+      },
+      {
+        "title": "Bansal BOOST",
+        "description": "A National Level Scholarship cum Aptitude Testing Program that evaluates students’ knowledge and identifies their academic strengths."
+      }
+    ]
+  },
+  "results": {
+    "sectionHeader": {
+      "badge": "Our Results",
+      "title": "JEE Main Session-I Result 2026",
+      "subtitle": "Our results speak for our academic excellence. Meet the toppers who achieved historic percentiles in JEE Main 2026."
+    },
+    "items": [
+      {
+        "name": "SNEHIL ANAND",
+        "rank": "Featured Topper",
+        "score": "99.99%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      },
+      {
+        "name": "TAARAN GUPTA",
+        "rank": "Featured Topper",
+        "score": "99.86%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_rahul.jpg"
+      },
+      {
+        "name": "APRAMEY GUPTA",
+        "rank": "Topper",
+        "score": "99.73%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      },
+      {
+        "name": "G. PRANEETH",
+        "rank": "Topper",
+        "score": "99.69%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_rahul.jpg"
+      },
+      {
+        "name": "RUDRANSH MUDGAL",
+        "rank": "Topper",
+        "score": "99.56%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      },
+      {
+        "name": "KARAN YADAV",
+        "rank": "Topper",
+        "score": "99.53%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_rahul.jpg"
+      },
+      {
+        "name": "DIVYANSH PRATAP SINGH",
+        "rank": "Topper",
+        "score": "99.52%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      },
+      {
+        "name": "SHAILAJ GOYAL",
+        "rank": "Topper",
+        "score": "99.47%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_rahul.jpg"
+      },
+      {
+        "name": "AKULA SRI VARSHA",
+        "rank": "Topper",
+        "score": "99.47%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      },
+      {
+        "name": "UTKARSH TIWARI",
+        "rank": "Topper",
+        "score": "99.43%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_rahul.jpg"
+      },
+      {
+        "name": "RAUNAK GOYAL",
+        "rank": "Topper",
+        "score": "99.42%ile",
+        "exam": "JEE Main 2026",
+        "photoUrl": "/assets/result_snehal.jpg"
+      }
+    ],
+    "ctaText": "View All Results",
+    "ctaCloseText": "Show Top Ranks"
+  },
+  "whyChooseUs": {
+    "sectionHeader": {
+      "badge": "Why Join Us",
+      "title": "Why Choose Bansal Classes",
+      "subtitle": "Unrivalled academic systems engineered to unlock every student's potential."
+    },
+    "items": [
+      { "title": "Proven Success", "desc": "Proven success in JEE and NEET coaching." },
+      { "title": "Expert Faculty", "desc": "Highly qualified and experienced faculty." },
+      { "title": "State-of-the-Art Infrastructure", "desc": "State-of-the-art infrastructure and resources." },
+      { "title": "Personalized Mentoring", "desc": "Personalized mentoring for individual growth." },
+      { "title": "Academic Scholarships", "desc": "Scholarships to reward academic excellence." },
+      { "title": "Regular Evaluation", "desc": "Regular tests, mock exams, and feedback sessions." },
+      { "title": "Healthy Competition", "desc": "Compete with the best minds across the country." },
+      { "title": "Merit-based Rewards", "desc": "Merit-based scholarships to motivate students." }
+    ]
+  },
+  "faculty": {
+    "sectionHeader": {
+      "badge": "Kota Faculty",
+      "title": "Learn from the Masters",
+      "subtitle": "Our faculty team comprises seasoned educators, former IITians, and medical doctors."
+    },
+    "items": [
+      {
+        "name": "Dr. Ravi Kumar",
+        "subject": "Physics HOD",
+        "experience": "15 Years Experience",
+        "qualification": "Ph.D. in Physics, Ex-Kota Senior Faculty",
+        "photoUrl": "/assets/faculty_ravi.jpg"
+      },
+      {
+        "name": "Prof. Ananya Roy",
+        "subject": "Chemistry HOD",
+        "experience": "12 Years Experience",
+        "qualification": "M.Tech IIT Bombay, Organic Chemistry Specialist",
+        "photoUrl": "/assets/faculty_ravi.jpg"
+      },
+      {
+        "name": "Dr. Amit Verma",
+        "subject": "Biology HOD",
+        "experience": "18 Years Experience",
+        "qualification": "MBBS, Medical entrance coaching specialist",
+        "photoUrl": "/assets/faculty_ravi.jpg"
+      }
+    ]
+  },
+  "facilities": {
+    "sectionHeader": {
+      "badge": "Infrastructure",
+      "title": "Premium Campus Facilities",
+      "subtitle": "Creating a comfortable, distraction-free environment that supports intense studies."
+    },
+    "items": [
+      { "icon": "smart_classroom", "title": "Smart Classrooms", "description": "Equipped with interactive audio-visual boards, ergonomic seats, and climate control." },
+      { "icon": "ac_rooms", "title": "AC Rooms", "description": "Fully air-conditioned spaces that maintain high concentration during long lectures." },
+      { "icon": "hostel", "title": "Hostel Facility", "description": "Safe, separate hostels for boys and girls with strict study hours, healthy meals, and warden supervision." },
+      { "icon": "library", "title": "Comprehensive Library", "description": "Thousands of books, reference publications, exam archives, and digital study portals." },
+      { "icon": "computer_lab", "title": "Computer Testing Lab", "description": "High-speed lab mimicking JEE computer-based online testing centers." },
+      { "icon": "transport", "title": "Safe Transportation", "description": "Own bus network covering major areas for safe commuting to and from campus." },
+      { "icon": "security", "title": "CCTV Security", "description": "24/7 security staff and complete cameras surveillance across all facilities." },
+      { "icon": "study_hall", "title": "Dedicated Study Hall", "description": "Quiet libraries and reading halls open till midnight for undisturbed preparation." },
+      { "icon": "workspace_premium", "title": "Global Certification", "description": "Our programs are recognized nationwide, ensuring credibility and respect in your academic pursuits." },
+      { "icon": "group", "title": "Alumni Support", "description": "Join a thriving community of successful alumni for mentorship and guidance." },
+      { "icon": "library_books", "title": "Books & Library Access", "description": "Comprehensive study materials and a well-equipped library for immersive learning." }
+    ]
+  },
+  "blog": {
+    "sectionHeader": {
+      "badge": "Latest Articles",
+      "title": "Resources & Insights",
+      "subtitle": "Stay updated with academic guides, competitive exam strategies, and educational success routes."
+    },
+    "items": [
+      {
+        "title": "Why Choose Bansal Classes Vizag for JEE Advanced and NEET UG Preparation?",
+        "excerpt": "Bansal Classes Vizag has become a trusted name among students...",
+        "author": "bansalclassesvizag@gmail.com",
+        "date": "November 29, 2024"
+      },
+      {
+        "title": "Difference Between JEE Advanced and NEET UG Courses",
+        "excerpt": "Difference Between JEE Advanced and NEET UG Courses JEE Advanced...",
+        "author": "bansalclassesvizag@gmail.com",
+        "date": "November 29, 2024"
+      },
+      {
+        "title": "Inter BiPC Integrated with NEET UG: A Gateway to Medical Success",
+        "excerpt": "Inter BiPC Integrated with NEET UG: A Gateway to Medical...",
+        "author": "bansalclassesvizag@gmail.com",
+        "date": "November 29, 2024"
+      },
+      {
+        "title": "JEE Advanced Course: A Comprehensive Guide to Ace the Exam",
+        "excerpt": "JEE Advanced Course: A Comprehensive Guide to Ace the Exam...",
+        "author": "bansalclassesvizag@gmail.com",
+        "date": "November 29, 2024"
+      }
+    ]
+  },
+  "scholarship": {
+    "title": "Bansal Scholarship cum Admission Test (BSAT) 2026",
+    "subtitle": "Get up to 100% scholarship on coaching fees based on your talent. Registrations close soon!",
+    "ctaText": "Register for BSAT Scholarship Test",
+    "badge": "UP TO 100% SCHOLARSHIP"
+  },
+  "testimonials": {
+    "sectionHeader": {
+      "badge": "Success Stories",
+      "title": "What Our Students Say",
+      "subtitle": "Real stories from students who achieved top-tier success under our guidance."
+    },
+    "items": [
+      {
+        "rating": 5,
+        "quote": "Bansal Classes helped me secure 99.99 percentile. The structured study sheets and continuous evaluation developed my problem-solving speed and accuracy.",
+        "name": "Snehal Anand",
+        "subtext": "99.99% - AIR-15, JEE Advanced"
+      },
+      {
+        "rating": 5,
+        "quote": "Kota's pioneer pedagogy works. The daily doubt-solving desks were my savior. I got AIR-42, all thanks to the mentoring and support system of the faculty.",
+        "name": "Rahul Gupta",
+        "subtext": "99.95% - AIR-42, JEE Advanced"
+      },
+      {
+        "rating": 5,
+        "quote": "Bansal Classes study sheets and chemistry doubt sessions helped me clear NEET with a 710/720 score. The reading room was extremely helpful during prep.",
+        "name": "Priya Sharma",
+        "subtext": "AIR-98, NEET (UG)"
+      }
+    ]
+  },
+  "gallery": {
+    "sectionHeader": {
+      "badge": "Campus Glimpse",
+      "title": "Explore Our Campus",
+      "subtitle": "Get a visual tour of our lecture blocks, research desks, and residential rooms."
+    },
+    "categories": ["All", "Campus", "Classroom", "Hostel", "Laboratory"],
+    "items": [
+      { "title": "Bansal Center Facade", "category": "Campus", "imageUrl": "/assets/bansal_facade.jpg" },
+      { "title": "Bansal Lecture Hall", "category": "Classroom", "imageUrl": "/assets/bansal_classroom.jpg" },
+      { "title": "Neat Hostel Study Spaces", "category": "Hostel", "imageUrl": "/assets/hostel.jpg" },
+      { "title": "Chemistry Testing Desk", "category": "Laboratory", "imageUrl": "/assets/bansal_lab.jpg" },
+      { "title": "Reception & Counselling Desk", "category": "Campus", "imageUrl": "/assets/bansal_reception_hq.jpg" },
+      { "title": "Smart Digital Classrooms", "category": "Classroom", "imageUrl": "/assets/bansal_classroom.jpg" }
+    ]
+  },
+  "admissionFlow": {
+    "sectionHeader": {
+      "badge": "Admission Guide",
+      "title": "Simple 4-Step Process",
+      "subtitle": "Begin your journey to academic success with these quick steps."
+    },
+    "steps": [
+      { "number": "1", "title": "Fill Form", "desc": "Submit the enquiry form or register for BSAT online/offline." },
+      { "number": "2", "title": "Counselling", "desc": "Discuss your goals with our experienced career counselors." },
+      { "number": "3", "title": "Admission", "desc": "Choose your batch, claim scholarship discount, and enroll." },
+      { "number": "4", "title": "Start Learning", "desc": "Get your books, login credentials, and attend induction." }
+    ]
+  },
+  "faqs": {
+    "sectionHeader": {
+      "badge": "FAQs",
+      "title": "Frequently Asked Questions",
+      "subtitle": "Got queries? Find responses to common questions from students and parents."
+    },
+    "items": [
+      { "question": "What is the average batch strength?", "answer": "To ensure personalized attention, our average batch strength is limited to 35-40 students per class." },
+      { "question": "Do you provide hostel facilities?", "answer": "Yes, we provide separate fully air-conditioned hostel facilities for boys and girls, with 24/7 security, warden supervision, and study halls." },
+      { "question": "Do you provide transportation?", "answer": "Yes, we own a fleet of buses covering all major pick-up points across the city. Safety is our primary concern." },
+      { "question": "What is the fee structure and payment schedule?", "answer": "Fees vary based on the chosen course and scholarship discounts (up to 100% via BSAT). We offer flexible installment payments as well as one-time payment discounts. Contact us for a detailed brochure." }
+    ]
+  },
+  "contact": {
+    "sectionHeader": {
+      "badge": "Visit Us",
+      "title": "Bansal Classes Vizag Center",
+      "subtitle": "Visit our campus or get in touch for admissions, counseling, or support."
+    },
+    "address": "D.No 48-7-39, Flower Market Road, Srinagar, Beside Ramatalikies Theater, Visakhapatnam - 530016",
+    "phone": "+91-8919116433",
+    "email": "bansalclassesvizag@gmail.com",
+    "hours": "Mon - Sat: 8:00 AM - 8:00 PM | Sun: 9:00 AM - 1:00 PM",
+    "mapEmbedUrl": "https://maps.google.com/maps?q=D.No%2048-7-39,%20Flower%20Market%20Road,%20Srinagar,%20Beside%20Ramatalikies%20Theater,%20Visakhapatnam%20-%20530016&t=&z=15&ie=UTF8&iwloc=&output=embed"
+  },
+  "footer": {
+    "aboutText": "Bansal Classes Private Limited is India's pioneer coaching brand, establishing the foundation of competitive entrance training in Kota, Rajasthan.",
+    "socials": [
+      { "name": "Facebook", "href": "https://facebook.com", "icon": "facebook" },
+      { "name": "Twitter", "href": "https://twitter.com", "icon": "twitter" },
+      { "name": "Instagram", "href": "https://instagram.com", "icon": "instagram" },
+      { "name": "LinkedIn", "href": "https://linkedin.com", "icon": "linkedin" }
+    ],
+    "copyright": "© 2026 Bansal Classes Private Limited. All Rights Reserved."
+  },
+  "floating": {
+    "whatsappText": "Hello! I am interested in admission details for Bansal Classes Vizag.",
+    "whatsappUrl": "https://wa.me/918919116433",
+    "callUrl": "tel:+918919116433"
+  }
+}
